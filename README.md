@@ -1,2 +1,2 @@
-# QrGenerator
-QR code generator, you enter url, and it outputs image of QR for that site.
+You need to enter this to terminal for this code to work:
+""pip install qrcode[pil]""
